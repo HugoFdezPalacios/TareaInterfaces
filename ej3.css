@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    font-family: sans-serif;
+
+    background-image: url('recursos/Sala_cine.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+/* CONTENEDOR CENTRADO Y VERTICAL */
+.container {
+    display: flex;
+    flex-direction: column; /* apila las tarjetas */
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px; /* espacio entre tarjetas */
+}
+
+.card {
+    width: 450px;    
+    height: 600px;   
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.5s linear;
+}
+.card:first-child .back img {
+    object-fit: contain; /* asegura que se vea completa */
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    border-radius: 20px;
+}
+
+.card:hover {
+    transform: rotateY(180deg);
+}
+
+.front, .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* VIDEO / IMAGEN */
+.front img,
+.back img,
+.front video,
+.back video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* mejor para video */
+    background-color: black;
+    border-radius: 20px;
+}
+
+.back {
+    transform: rotateY(180deg);
+}
+
+/* TITULO EN LA PARTE FRONTAL */
+.titulo-card {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 0 0 10px black;
+}
+
+/* TEXTO DESCRIPTIVO EN LA PARTE TRASERA */
+.texto-card {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+    text-shadow: 0 0 8px black;
+    box-sizing: border-box;
+}
+
+
+
+

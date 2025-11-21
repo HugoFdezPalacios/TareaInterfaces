@@ -1,0 +1,7 @@
+Alumno: [TU NOMBRE]
+DNI: [DNI]
+
+Descripción:
+Ejercicio 1: Repositorio de imágenes con animación y textos alternativos.
+Ejercicio 2: Web de videos y audios con explicaciones y descargas.
+Ejercicio 3: Tarjeta giratoria con imagen y video.

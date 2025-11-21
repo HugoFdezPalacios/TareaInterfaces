@@ -1,0 +1,39 @@
+body{
+    background:rgba(0,0,0,0.1);
+    font-family:sans-serif;
+}
+.cabecera{
+    color:red;
+    font-weight:bold;
+    border:4px double red;
+    text-align:center;
+}
+.videos {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+video {
+    width: 100%;
+    max-width: 320px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.audios {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.audio {
+    text-align: center;
+    max-width: 320px;
+}
+
+h2{color:green;}
